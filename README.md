@@ -1,0 +1,2 @@
+# fuelprices.lovable.app
+Fuelprices
